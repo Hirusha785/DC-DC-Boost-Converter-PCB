@@ -1,0 +1,42 @@
+** Drc report for DC-DC Boost Converter.kicad_pcb **
+** Created on 2026-05-25T18:23:57+0530 **
+
+** Found 8 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(179.3998 mm, 100.1000 mm): Segment on Edge.Cuts
+    @(177.0400 mm, 81.9300 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(176.3787 mm, 81.0213 mm): Arc on Edge.Cuts
+    @(179.7000 mm, 79.2700 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(176.3787 mm, 100.1000 mm): Arc on Edge.Cuts
+    @(177.0400 mm, 101.4300 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(179.3998 mm, 100.1000 mm): Segment on Edge.Cuts
+    @(179.7000 mm, 98.7700 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(136.0378 mm, 100.1000 mm): Arc on Edge.Cuts
+    @(131.9000 mm, 101.3300 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(133.0000 mm, 81.0213 mm): Segment on Edge.Cuts
+    @(134.5600 mm, 98.6700 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(133.0000 mm, 81.0213 mm): Segment on Edge.Cuts
+    @(131.9000 mm, 82.3513 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(136.0000 mm, 81.0213 mm): Arc on Edge.Cuts
+    @(134.5600 mm, 79.6913 mm): Segment on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
